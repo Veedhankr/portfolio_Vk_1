@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Veedhan Kumar — Graphic Designer</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="nav-wrap">
+    <nav class="nav">
+      <a href="#home" class="nav-logo">
+        <img src="images/logo-vidhan.png" alt="Veedhan Kumar Logo" />
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#branding">Branding</a></li>
+        <li><a href="#product">Product</a></li>
+        <li><a href="#contact" class="nav-cta">Let's Talk</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="images/banner-1-desktop.png" alt="Hero Banner" class="hero-img hero-img-1 active" />
+      <img src="images/banner-2-desktop.png" alt="Hero Banner 2" class="hero-img hero-img-2" />
+      <img src="images/founder-Banner-desktop.png" alt="Hero Banner 3" class="hero-img hero-img-3" />
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-tag">Graphic Designer &amp; Visual Storyteller</p>
+      <h1 class="hero-title">
+        Veedhan<br /><em>Kumar</em>
+      </h1>
+      <p class="hero-sub">Crafting bold visuals that communicate, convert, and captivate.</p>
+      <div class="hero-actions">
+        <a href="#work" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero-dots">
+      <button class="dot active" data-slide="0"></button>
+      <button class="dot" data-slide="1"></button>
+      <button class="dot" data-slide="2"></button>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img-wrap">
+          <img src="images/logo-vidhan.png" alt="Veedhan Kumar" class="about-portrait" />
+          <div class="about-badge">B.Des Graduate</div>
+        </div>
+        <div class="about-text">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Turning ideas into<br /><em>visual language</em></h2>
+          <p>I'm Veedhan Kumar, a graphic designer with a passion for creating impactful visual identities, product packaging, and marketing materials. With a B.Des background, I bring a blend of conceptual thinking and technical craft to every project.</p>
+          <p>From brand identities and packaging to posters and social media content — I design with purpose, precision, and personality.</p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num">50+</span>
+              <span class="stat-label">Projects Completed</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">20+</span>
+              <span class="stat-label">Happy Clients</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">3+</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURED BANNERS ===== -->
+  <section class="banners section-sm">
+    <div class="container">
+      <span class="section-tag">Featured Campaign Work</span>
+      <h2 class="section-title">Banner &amp; Ad Design</h2>
+      <div class="banner-grid">
+        <div class="banner-item large">
+          <img src="images/banner-1-desktop.png" alt="Campaign Banner 1" />
+        </div>
+        <div class="banner-item">
+          <img src="images/banner-2-desktop.png" alt="Campaign Banner 2" />
+        </div>
+        <div class="banner-item">
+          <img src="images/Banner-4-desktop-1.png" alt="Campaign Banner 4" />
+        </div>
+        <div class="banner-item large">
+          <img src="images/founder-Banner-desktop.png" alt="Founder Banner" />
+        </div>
+        <div class="banner-item dark-full">
+          <img src="images/Banner-Black.png" alt="Black Banner" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WORK / PORTFOLIO GRID ===== -->
+  <section class="work section" id="work">
+    <div class="container">
+      <span class="section-tag">Portfolio</span>
+      <h2 class="section-title">Selected Work</h2>
+      <p class="section-desc">A curated selection across branding, posters, packaging, and social media design.</p>
+
+      <!-- Filter Tabs -->
+      <div class="filter-tabs">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="poster">Posters</button>
+        <button class="filter-btn" data-filter="brand">Branding</button>
+        <button class="filter-btn" data-filter="social">Social Media</button>
+        <button class="filter-btn" data-filter="packaging">Packaging</button>
+      </div>
+
+      <div class="portfolio-grid" id="portfolioGrid">
+
+        <!-- Posters -->
+        <div class="portfolio-item" data-category="poster">
+          <div class="portfolio-img-wrap">
+            <img src="images/UnityDay_Poster_VeedhanKumar_B.Des-2.jpg" alt="Unity Day Poster" loading="lazy" />
+            <div class="portfolio-overlay">
+              <span class="portfolio-cat">Poster Design</span>
+              <h3>Unity Day Poster</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="poster">
+          <div class="portfolio-img-wrap">
+            <img src="images/Burger-poster.png" alt="Burger Poster" loading="lazy" />
+            <div class="portfolio-overlay">
+              <span class="portfolio-cat">Poster Design</span>
+              <h3>Burger Poster</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="poster">
+          <div class="portfolio-img-wrap">
+            <img src="images/US-VS-THEM.png" alt="US VS THEM Poster" loading="lazy" />
+            <div class="portfolio-overlay">
+              <span class="portfolio-cat">Poster Design</span>
+              <h3>Us vs Them</h3>
+            </div>
+          </div>
+        </div>
+
+        <!-- Social Media -->
+        <div class="portfolio-item" data-category="social">
+          <div class="portfolio-img-wrap">
+            <img src="images/1st.png" alt="Social Media Post" loading="lazy" />
+            <div class="portfolio-overlay">
+              <span class="portfolio-cat">Social Media</span>
+              <h3>Social Post Design</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="social">
+          <div class="portfolio-img-wrap">
+            <img src="images/Educative.png" alt="Educative Post" loading="lazy" />
+            <div class="portfolio-overlay">
+              <span class="portfolio-cat">Social Media</span>
+              <h3>Educative Content</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="social">
+          <div class="portfolio-img-wrap">
+            <img src="images/25-04-26.jpg" alt="Social Media Design" loading="lazy" />
+            <div class="portfolio-overlay">
+              <span class="portfolio-cat">Social Media</span>
+              <h3>Social Campaign</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="social">
+          <div class="portfolio-img-wrap">
+            <img src="images/Artboard-1-1.jpg" alt="Artboard Design" loading="lazy" />
+            <div class="portfolio-overlay">
+              <span class="portfolio-cat">Social Media</span>
+              <h3>Brand Post Series</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="social">
+          <div class="portfolio-img-wrap">
+            <img src="images/Artboard-2-1.jpg" alt="Artboard Design 2" loading="lazy" />
+            <div class="portfolio-overlay">
+              <span class="portfolio-cat">Social Media</span>
+              <h3>Brand Post Series 2</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="social">
+          <div class="portfolio-img-wrap">
+            <img src="images/Artboard-3-1.jpg" alt="Artboard Design 3" loading="lazy" />
+            <div class="portfolio-overlay">
+              <span class="portfolio-cat">Social Media</span>
+              <h3>Brand Post Series 3</h3>
+            </div>
+          </div>
+        </div>
+
+        <!-- Branding -->
+        <div class="portfolio-item" data-category="brand">
+          <div class="portfolio-img-wrap">
+            <img src="images/BUSINESS-CARD-01.jpg.jpeg" alt="Business Card" loading="lazy" />
+            <div class="portfolio-overlay">
+              <span class="portfolio-cat">Branding</span>
+              <h3>Business Card Design</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="brand">
+          <div class="portfolio-img-wrap">
+            <img src="images/BUSINESS-CARD-VEEDHAN-02.jpg.jpeg" alt="Business Card 2" loading="lazy" />
+            <div class="portfolio-overlay">
+              <span class="portfolio-cat">Branding</span>
+              <h3>Business Card — V2</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="brand">
+          <div class="portfolio-img-wrap">
+            <img src="images/letter-head-.jpg.jpeg" alt="Letterhead Design" loading="lazy" />
+            <div class="portfolio-overlay">
+              <span class="portfolio-cat">Branding</span>
+              <h3>Letterhead Design</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="brand">
+          <div class="portfolio-img-wrap">
+            <img src="images/veedhan-joining-kit.jpg.jpeg" alt="Joining Kit" loading="lazy" />
+            <div class="portfolio-overlay">
+              <span class="portfolio-cat">Branding</span>
+              <h3>Joining Kit Design</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="brand">
+          <div class="portfolio-img-wrap">
+            <img src="images/image-manupulation.png" alt="Image Manipulation" loading="lazy" />
+            <div class="portfolio-overlay">
+              <span class="portfolio-cat">Branding</span>
+              <h3>Image Manipulation</h3>
+            </div>
+          </div>
+        </div>
+
+        <!-- Packaging -->
+        <div class="portfolio-item" data-category="packaging">
+          <div class="portfolio-img-wrap">
+            <img src="images/Meal-in-mins.jpg" alt="Meal in Minutes Packaging" loading="lazy" />
+            <div class="portfolio-overlay">
+              <span class="portfolio-cat">Packaging</span>
+              <h3>Meal in Minutes</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="packaging">
+          <div class="portfolio-img-wrap">
+            <img src="images/shampoos.png" alt="Shampoo Packaging" loading="lazy" />
+            <div class="portfolio-overlay">
+              <span class="portfolio-cat">Packaging</span>
+              <h3>Shampoo Product Design</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="packaging">
+          <div class="portfolio-img-wrap">
+            <img src="images/the-first-dog-effects-2-main.png" alt="Pet Product Design" loading="lazy" />
+            <div class="portfolio-overlay">
+              <span class="portfolio-cat">Packaging</span>
+              <h3>Pet Product Packaging</h3>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BRANDING SECTION ===== -->
+  <section class="branding section" id="branding">
+    <div class="container">
+      <span class="section-tag">Identity Design</span>
+      <h2 class="section-title">Branding &amp; Identity</h2>
+      <p class="section-desc">Complete visual identity systems — from logo design to brand collateral.</p>
+      <div class="branding-showcase">
+        <div class="brand-feature">
+          <div class="brand-img-wrap">
+            <img src="images/Business-card.png" alt="Business Card Design" />
+          </div>
+          <div class="brand-text">
+            <h3>Business Card</h3>
+            <p>Professional brand identity with clean typography and purposeful layout. Each card tells the brand story in a glance.</p>
+          </div>
+        </div>
+        <div class="brand-feature reverse">
+          <div class="brand-img-wrap">
+            <img src="images/veedhan-joining-kit.jpg.jpeg" alt="Joining Kit" />
+          </div>
+          <div class="brand-text">
+            <h3>Joining Kit</h3>
+            <p>Complete onboarding design kit — creating the first impression that lasts. Thoughtfully designed collateral for brand consistency.</p>
+          </div>
+        </div>
+        <div class="brand-feature">
+          <div class="brand-img-wrap">
+            <img src="images/image-manupulation.png" alt="Image Manipulation" />
+          </div>
+          <div class="brand-text">
+            <h3>Visual Manipulation</h3>
+            <p>Creative photo retouching and compositing that elevates brand imagery to a professional standard.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCT PACKAGING ===== -->
+  <section class="product section" id="product">
+    <div class="container">
+      <span class="section-tag">Packaging Design</span>
+      <h2 class="section-title">Product &amp; Packaging</h2>
+      <p class="section-desc">Packaging that stands out on shelves and communicates quality at a glance.</p>
+      <div class="product-grid">
+        <div class="product-item">
+          <img src="images/Astaxanthin.png" alt="Astaxanthin Product" loading="lazy" />
+          <div class="product-label">
+            <h4>Astaxanthin Supplement</h4>
+            <span>Health &amp; Wellness</span>
+          </div>
+        </div>
+        <div class="product-item">
+          <img src="images/Omega-3-Complex.png" alt="Omega 3 Complex" loading="lazy" />
+          <div class="product-label">
+            <h4>Omega-3 Complex</h4>
+            <span>Nutraceutical Packaging</span>
+          </div>
+        </div>
+        <div class="product-item">
+          <img src="images/CollagenHa.png" alt="Collagen HA" loading="lazy" />
+          <div class="product-label">
+            <h4>Collagen HA</h4>
+            <span>Beauty Supplement</span>
+          </div>
+        </div>
+        <div class="product-item">
+          <img src="images/Clean-Base.png" alt="Clean Base" loading="lazy" />
+          <div class="product-label">
+            <h4>Clean Base</h4>
+            <span>Skincare Line</span>
+          </div>
+        </div>
+        <div class="product-item">
+          <img src="images/Zinc-Biotin.png" alt="Zinc Biotin" loading="lazy" />
+          <div class="product-label">
+            <h4>Zinc + Biotin</h4>
+            <span>Health Supplement</span>
+          </div>
+        </div>
+        <div class="product-item">
+          <img src="images/shampoos.png" alt="Shampoo Range" loading="lazy" />
+          <div class="product-label">
+            <h4>Shampoo Range</h4>
+            <span>Personal Care</span>
+          </div>
+        </div>
+        <div class="product-item">
+          <img src="images/Meal-in-mins-front.jpg" alt="Meal in Mins" loading="lazy" />
+          <div class="product-label">
+            <h4>Meal in Minutes</h4>
+            <span>Food Packaging</span>
+          </div>
+        </div>
+        <div class="product-item">
+          <img src="images/the-first-dog-effects-2-main.png" alt="Pet Product" loading="lazy" />
+          <div class="product-label">
+            <h4>Pet Care Product</h4>
+            <span>Animal Wellness</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Badge Icons Row -->
+      <div class="badges-row">
+        <img src="images/Global-Standard-transparent-bg.png" alt="Global Standard" />
+        <img src="images/Lab-Tested-transparent-bg.png" alt="Lab Tested" />
+        <img src="images/Scientifically-Backed-transparent-bg.png" alt="Scientifically Backed" />
+        <img src="images/No-Sugar-Fillers-or-Artificial-Preservatives-transparent-bg.png" alt="No Sugar" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== POSTER WORK ===== -->
+  <section class="posters section-sm">
+    <div class="container">
+      <span class="section-tag">Print &amp; Digital</span>
+      <h2 class="section-title">Poster &amp; Print Design</h2>
+      <div class="posters-grid">
+        <div class="poster-item tall">
+          <img src="images/UnityDay_Poster_VeedhanKumar_B.Des-2.jpg" alt="Unity Day Poster" loading="lazy" />
+          <div class="poster-overlay">
+            <h4>Unity Day Poster</h4>
+            <p>Academic Competition Entry — B.Des</p>
+          </div>
+        </div>
+        <div class="poster-item">
+          <img src="images/Burger-poster.png" alt="Burger Poster" loading="lazy" />
+          <div class="poster-overlay">
+            <h4>Burger Campaign</h4>
+            <p>Food &amp; Beverage Poster</p>
+          </div>
+        </div>
+        <div class="poster-item">
+          <img src="images/US-VS-THEM.png" alt="US VS THEM" loading="lazy" />
+          <div class="poster-overlay">
+            <h4>Us vs Them</h4>
+            <p>Conceptual Poster</p>
+          </div>
+        </div>
+        <div class="poster-item">
+          <img src="images/dr-pranjal.png" alt="Dr. Pranjal" loading="lazy" />
+          <div class="poster-overlay">
+            <h4>Dr. Pranjal</h4>
+            <p>Medical Professional Portrait</p>
+          </div>
+        </div>
+        <div class="poster-item">
+          <img src="images/Educative.png" alt="Educative Design" loading="lazy" />
+          <div class="poster-overlay">
+            <h4>Educative</h4>
+            <p>Educational Content Design</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact-inner">
+        <div class="contact-text">
+          <span class="section-tag">Let's Collaborate</span>
+          <h2 class="section-title">Have a project<br />in mind?</h2>
+          <p>I'm always open to discussing new opportunities, creative projects, or just a friendly chat about design.</p>
+          <div class="contact-links">
+            <a href="mailto:hello@veedhankumar.com" class="contact-link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              hello@veedhankumar.com
+            </a>
+            <a href="https://www.instagram.com/veedhankumar" target="_blank" rel="noopener" class="contact-link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              @veedhankumar
+            </a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="john@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="project">Project Type</label>
+            <select id="project" name="project">
+              <option value="">Select a service...</option>
+              <option value="branding">Branding &amp; Identity</option>
+              <option value="packaging">Packaging Design</option>
+              <option value="social">Social Media Design</option>
+              <option value="poster">Poster &amp; Print</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Tell me about your project</label>
+            <textarea id="message" name="message" rows="4" placeholder="Describe your project, goals, timeline..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">Send Message →</button>
+          <div class="form-success" id="formSuccess">
+            ✓ Message sent! I'll get back to you soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="images/logo-vidhan.png" alt="Veedhan Kumar" class="footer-logo" />
+          <p>Graphic Designer crafting impactful visual experiences for brands that want to stand out.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h5>Navigation</h5>
+            <ul>
+              <li><a href="#about">About</a></li>
+              <li><a href="#work">Portfolio</a></li>
+              <li><a href="#branding">Branding</a></li>
+              <li><a href="#product">Packaging</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>Services</h5>
+            <ul>
+              <li>Brand Identity</li>
+              <li>Packaging Design</li>
+              <li>Social Media</li>
+              <li>Poster &amp; Print</li>
+              <li>Photo Editing</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Veedhan Kumar. All rights reserved.</p>
+        <p>Designed &amp; Built with passion.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
